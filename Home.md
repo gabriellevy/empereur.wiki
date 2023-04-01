@@ -6,9 +6,14 @@ ces décisions affecteraient bien sûr le futur de l'empire amis surtout celui d
 * ne pas monter de bonne fin au sens strict mais des directions diverses et leurs conséquences
 * s'amuser à prendre des décisions importantes de manière légère et observer le résultat
 
+## HISTORIQUE OU PAS ?
+
+Je ne suis pas sûr qu'il faille choisir réellement une période et jouer ses évènements historiques. Plutôt prendre une période très large du genre 150 à 350 et faire jouer des événements (et surtout des chaînes d'événements) de manière semi aléatoire.
+
 ## A FAIRE : 
 ### Sélectionner une période
 De préférence elle aura des enjeux complexes et variés. Exemples : 
+* gestion de la famille et de al concurrence dynastique
 * gestion du christianisme
 * révoltes internes (plus ou moins justifiées)
 * construction de monuments
