@@ -30,7 +30,7 @@ Exemples : Commode
 ## Magnanime / Cruel
 
 * Exemples magnanime : César
-* Exemples cruel : Caracalla
+* Exemples cruel/agressif : Caracalla
 
 ## Bâtisseur
 
